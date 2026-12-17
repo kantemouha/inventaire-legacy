@@ -9,3 +9,7 @@
 | Branches `arrondi` et `nouvelle-tva` | Selon l’énoncé, les deux branches modifient la même ligne. | Comparer les changements et valider la règle métier avant de résoudre le conflit au J3. |
 | Branche `test-marc` | Son dernier message, `wip`, ne suffit pas à savoir si le travail est encore utile. | Examiner ses commits avant de décider du sort de la branche. |
 | Racine du dépôt | La liste des fichiers suivis ne contient ni `README.md`, ni `CONTRIBUTING.md`, ni `LICENSE`. | Ajouter ces trois fichiers avant la première publication. |
+
+## Si le dépôt avait déjà été public
+
+Il aurait fallu révoquer ou renouveler le secret immédiatement, puis vérifier s'il avait été utilisé. Réécrire l'historique du dépôt n'efface pas les copies déjà récupérées.
