@@ -1,4 +1,4 @@
-\# Inventaire Legacy
+# Inventaire Legacy
 
 
 
@@ -6,15 +6,15 @@ Inventaire Legacy est un projet Java repris dans le cadre du TP 06. Il calcule l
 
 
 
-\## Prérequis
+## Prérequis
 
 
 
-\- Un JDK Java. Le projet a été vérifié avec Java 21.
+- Un JDK Java. Le projet a été vérifié avec Java 21.
 
 
 
-\## Compiler et lancer le projet
+## Compiler et lancer le projet
 
 
 
@@ -38,15 +38,15 @@ La dernière commande lance un exemple de calcul du total TTC pour un panier.
 
 
 
-\## Fichiers du projet
+## Fichiers du projet
 
 
 
-\- `src/Panier.java` calcule le total TTC du panier.
+- `src/Panier.java` calcule le total TTC du panier.
 
-\- `src/Stock.java` gère les quantités en stock.
+- `src/Stock.java` gère les quantités en stock.
 
-\- `AUDIT.md` présente les problèmes repérés et les actions de nettoyage.
+- `AUDIT.md` présente les problèmes repérés et les actions de nettoyage.
 
-\- `journal.md` retrace les étapes du TP.
+- `journal.md` retrace les étapes du TP.
 
