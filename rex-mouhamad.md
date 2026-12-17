@@ -21,3 +21,11 @@ Je demanderais plus tôt une confirmation sur les cas d’application du taux de
 - [PR #3 — Arrondi et prédiction](https://github.com/kantemouha/inventaire-legacy/pull/3)
 - [PR #4 — TVA et résolution du conflit](https://github.com/kantemouha/inventaire-legacy/pull/4)
 - [Commit de résolution](https://github.com/kantemouha/inventaire-legacy/commit/a1d6b09)
+
+## Répartition du travail
+
+En plus de ma partie initiale, j’ai créé le tableau de suivi, pris en
+charge le chantier TVA, résolu le conflit avec l’arrondi et préparé
+le changelog. Les liens ci-dessus permettent de retrouver mes
+contributions. Au moment où j’ai écrit ce retour, mes PR étaient
+publiées et attendaient une approbation.
